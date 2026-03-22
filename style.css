@@ -1,0 +1,112 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+  background: linear-gradient(to right, #327a2c, #4b96a2);
+  font-family: 'Poppins', sans-serif;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+
+a {
+  color: #63f18b;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  padding: 20px;
+}
+
+
+.card {
+  background: white;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.05);
+  transition: all 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+}
+
+
+.subtitle {
+  font-size: 14px;
+  color: #6a7280;
+  margin-bottom: 30px;
+}
+
+
+.input-group {
+  margin-bottom: 20px;
+}
+.input-group label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: 500;
+  color: #374151;
+}
+.input-group input {
+  width: 100%;
+  padding: 12px 24px;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+  font-size: 14px;
+  transition: 0.3s;
+}
+.input-group input:focus {
+  border-color: #63f1e8;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+}
+
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  color: #6b7280;
+}
+
+
+button {
+  width: 100%;
+  padding: 12px;
+  background: #63f192;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover {
+  background: #46e58e;
+}
+
+
+.signup {
+  margin-top: 25px;
+  font-size: 14px;
+  text-align: center;
+  color: #2bb93b;
+}
+.signup a {
+  font-weight: 500;
+}
